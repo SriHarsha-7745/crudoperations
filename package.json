@@ -1,0 +1,21 @@
+{
+  "name": "crudproject",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "mongodb",
+    "nodejs"
+  ],
+  "license": "ISC",
+  "author": "Harsha",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
